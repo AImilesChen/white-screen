@@ -1,9 +1,12 @@
+"use client";
+import { usePathname } from "next/navigation";
 import { Header, Footer } from '../Layout';
 import type { SiteConfig } from '../../lib/site-config';
 import { uiStringsFor } from '../../lib/ui-strings';
 
-type Props = {config:SiteConfig; currentPath:string};
-export function SiteHeader({config,currentPath}:Props) {
+type Props = {config:SiteConfig; currentPath?:string};
+export function SiteHeader({config}:Props) {
+  const currentPath = usePathname();
   const t = uiStringsFor(config.language);
   const brand = <a className="screen-brand" href="/" aria-current={currentPath==='/'?'page':undefined}>
     {config.brandLogo && <img src={config.brandLogo} width={40} height={40} alt=""/>}{config.brandName}

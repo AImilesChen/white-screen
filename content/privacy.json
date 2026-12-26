@@ -7,33 +7,33 @@
   "sections": [
     {
       "id": "data-categories",
-      "title": "Data Categories",
-      "body": "This site processes the following categories of data: What a visitor gives the tool (files, text, settings) (source: the visitor; purpose: to do the job the visitor asked for; retention: only for the request; not kept after it unless the visitor saves it; processor: the visitor's own browser; legal basis: contract). No personal data beyond what is listed here is collected. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
+      "title": "What the site collects",
+      "body": "Your browser opens [White Screen](/) at your request. The test doesn’t collect what you see on the display. The live site counts page views and actions in aggregate to see which pages and controls help visitors. These counts use no cookies, device storage or visitor or session identifiers. They aren’t linked to each other or to you. Browsers that send Do Not Track or Global Privacy Control aren’t counted."
     },
     {
       "id": "processors",
-      "title": "Processors",
-      "body": "Who processes this data: the visitor's own browser handles What a visitor gives the tool (files, text, settings). No other party receives it."
+      "title": "Who handles a message",
+      "body": "If you use the contact form, the owner receives your email address and message to answer your request. Cloudflare hosts the site and stores those details for the owner. To limit spam, the site uses your network address to count submissions for ten minutes without saving the address in the contact database."
     },
     {
       "id": "retention",
-      "title": "Retention",
-      "body": "How long each kind of data is kept: What a visitor gives the tool (files, text, settings): only for the request; not kept after it unless the visitor saves it. When that period ends, the data is deleted."
+      "title": "When records are deleted",
+      "body": "The owner deletes your message and email after handling the request and any follow-up. The site clears expired submission counts after their ten-minute window. The white view lasts only until you exit or leave the page."
     },
     {
       "id": "rights-contact",
-      "title": "Rights/Contact",
-      "body": "You may ask what data relates to you, request corrections, or request deletion. Use the contact options available on this site; the operator responds within a reasonable time."
+      "title": "Your privacy rights",
+      "body": "Use the [contact form](/contact/) to ask what information relates to you or to request a correction or deletion. Include the address you used before so the owner can locate your message and respond within a reasonable time."
     },
     {
       "id": "non-affiliation",
-      "title": "Non-Affiliation",
-      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
+      "title": "Independence",
+      "body": "White Screen is independent of the device and browser makers it mentions. They don’t sponsor or endorse it. All trademarks belong to their respective owners."
     },
     {
       "id": "your-files",
-      "title": "Your Files",
-      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+      "title": "Your screen and files",
+      "body": "The test runs in your browser. It doesn’t read your files, capture a screenshot or send an image of your screen to the owner."
     }
   ],
   "schema": {

@@ -67,7 +67,7 @@ export function WhiteView({t}:{t:UiStrings}) {
         if(document.fullscreenElement===surface){changed(); return;}
         active='visible-page'; setMode(active); hint();
       };
-      timeout=window.setTimeout(fallback,800);
+      timeout=window.setTimeout(fallback,1000);
       try {
         if(typeof surface.requestFullscreen!=='function') fallback();
         else void surface.requestFullscreen().then(()=>{

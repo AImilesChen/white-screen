@@ -62,3 +62,10 @@
 .white-view.show-note span {opacity:1}
 @media(prefers-reduced-motion:reduce){.white-view span{transition:none}}
 .reply-form{display:grid;gap:20px;text-align:left;width:min(100%,40rem);margin-inline:auto}.reply-form :is(input,textarea){color:#082d42;background:white;border:2px solid #53788b;border-radius:var(--radius);padding:12px;width:100%;font:inherit;resize:vertical}.reply-form :is(input,textarea):hover{border-color:#082d42}.reply-form :is(input,textarea):focus-visible{outline:3px solid #005975;outline-offset:3px}.terms-index{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));text-align:left;gap:8px 24px}.terms-index a{display:flex;align-items:center;min-height:44px;text-decoration:underline}
+/* Keep the scan guide on the same grid as the display and footer. */
+:is(#white-surface,#controls-and-limits).ss-section > .ss-container {inline-size:100%;grid-column:feature}
+/* Center the one-step action and its exit hint together on the white field. */
+.ss-tool-part[data-capability="white-view"] { justify-content:center }
+.ss-tool-part[data-capability="white-view"] .ss-action { align-items:center }
+.ss-tool-part[data-capability="white-view"] .ss-primary { min-inline-size:min(100%, max(12rem, 34%)) }
+.white-view[data-mode="opening"] span { opacity:1 }

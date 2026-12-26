@@ -7,48 +7,48 @@
   "sections": [
     {
       "id": "acceptable-use",
-      "title": "Acceptable Use",
-      "body": "Use the site lawfully. Only process files and content you have the right to use, do not use it to infringe anyone else's copyright or other rights, do not try to disrupt, overload or get around how the site works, and do not scrape it at volume with automated tools. Use that breaks these rules may be blocked."
+      "title": "Acceptable use",
+      "body": "Use the [display test](/) lawfully and respect other people’s rights, including copyright. Only send content you have permission to share. Don’t disrupt or overload the site, bypass its safeguards or use automated tools to scrape it at scale. The owner may block access for misuse."
     },
     {
       "id": "warranty-boundary",
-      "title": "Warranty Boundary",
-      "body": "The site is provided “as is”, without warranties of any kind, express or implied, including accuracy of results, fitness for a particular purpose, or uninterrupted availability. Treat results as a starting point and check them before relying on them for anything important."
+      "title": "Limits of the test",
+      "body": "The white view gives you a surface to inspect by eye. It can’t diagnose a faulty display or determine whether a warranty covers a mark. Check with the manufacturer before making a repair decision. The site is provided as is, without express or implied warranties of accuracy, fitness for a particular purpose or uninterrupted availability."
     },
     {
       "id": "liability",
       "title": "Liability",
-      "body": "To the extent the law allows, the operator is not liable for any indirect, incidental or consequential loss arising from using or being unable to use the site, including loss of data or files. Keep a copy of your original files."
+      "body": "To the extent the law allows, the owner isn’t liable for indirect, incidental or consequential losses, including loss of files or data, from using the site or being unable to use it. Keep backups of important files."
     },
     {
       "id": "termination",
-      "title": "Termination",
-      "body": "You can stop using the site at any time. The operator may suspend or end access for use that breaks these terms, and may change or close the site or any feature of it; what happens to the remaining period of a paid plan is set out in the refund policy."
+      "title": "Ending access",
+      "body": "You can stop using the site at any time without notice. The owner may suspend or end access for violations of these terms and may change or discontinue a feature or the site itself."
     },
     {
       "id": "non-affiliation",
-      "title": "Non-Affiliation",
-      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
+      "title": "Independence",
+      "body": "White Screen is independent of the display manufacturers and browser makers it mentions. They don’t sponsor or endorse the site. All trademarks belong to their respective owners."
     },
     {
       "id": "terms",
-      "title": "Terms",
-      "body": "By using White Screen you agree to these terms. If you do not agree, please stop using the site. The site is free to use and needs no account; you can stop using it at any time without telling anyone."
+      "title": "Your agreement",
+      "body": "White Screen is free and requires no account. Using the site means you accept these terms. If you disagree, please stop using it."
     },
     {
       "id": "your-content",
-      "title": "Your Content",
-      "body": "Files, text and settings you provide stay yours. The site uses them only to do the processing you asked for, and processing that runs in your browser does not send your content to the operator. You are responsible for the content you provide and for how you use the results."
+      "title": "Your content",
+      "body": "You keep your rights to anything you provide. The display test runs in your browser without uploading your content. If you send a message, the owner uses it to handle your request as described in the [privacy policy](/privacy/). You’re responsible for what you send and how you use the test results."
     },
     {
       "id": "intellectual-property",
-      "title": "Intellectual Property",
-      "body": "The site's text, design, code and images belong to the operator of White Screen or its licensors. You may use the results you create with the site's tools for personal or commercial purposes; you may not copy or resell the site itself without permission."
+      "title": "Site ownership",
+      "body": "The owner or its licensors hold the rights to the site’s text, design, code and images. You can use the white view for personal or commercial purposes. You may not copy or resell the site itself without permission."
     },
     {
       "id": "changes-to-these-terms",
-      "title": "Changes To These Terms",
-      "body": "These terms may change as the site changes. The updated terms are published on this page and apply from then on; continuing to use the site after an update means you accept them."
+      "title": "Changes to these terms",
+      "body": "The owner may revise these terms as the site changes. New terms apply when published here. Continuing to use White Screen after an update means you accept the revised terms. You can [contact the owner](/contact/) with questions."
     }
   ],
   "schema": {

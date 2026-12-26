@@ -8,22 +8,22 @@
     {
       "id": "report-a-problem",
       "title": "Report a problem",
-      "body": "Include your device, browser, what you expected, and what happened. For example, tell us if browser controls stayed visible or if pressing Esc left you on the solid white surface."
+      "body": "Tell us which device and browser you used to open [White Screen](/). Describe what you expected and what happened instead. For example, did the address bar stay visible, or did the white view stay open after you pressed Esc?"
     },
     {
       "id": "suggest-a-feature",
       "title": "Suggest an improvement",
-      "body": "Describe what you were trying to do and what would make that task easier."
+      "body": "What were you trying to check? Tell us which part took extra effort and what would have helped."
     },
     {
       "id": "privacy-requests",
       "title": "Make a privacy request",
-      "body": "Read the [privacy policy](/privacy/) and say what you want corrected or deleted. If your request concerns an earlier message, include the email address you used for it."
+      "body": "See the [privacy policy](/privacy/) for what the site keeps. To correct or delete an earlier message, include the email address you used to send it."
     },
     {
       "id": "support-limits",
       "title": "Hardware support",
-      "body": "For help repairing a display or making a warranty claim, contact the manufacturer or seller."
+      "body": "For repairs or warranty claims, contact the manufacturer or seller of your display."
     }
   ],
   "schema": {

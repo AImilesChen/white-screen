@@ -7,13 +7,13 @@
   "sections": [
     {
       "id": "cookies",
-      "title": "Cookies",
-      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
+      "title": "Using the test without cookies",
+      "body": "[White Screen](/) uses no non-essential cookies, so it doesn’t need a consent banner. The live site counts page views and actions in aggregate without storing a visitor or session identifier on your device. It doesn’t link counts to each other or to you. Browsers that send Do Not Track or Global Privacy Control aren’t counted. Before introducing analytics or advertising cookies, the owner will update this policy and ask for consent. See the [privacy policy](/privacy/) for details about contact messages."
     },
     {
       "id": "non-affiliation",
-      "title": "Non-Affiliation",
-      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
+      "title": "Independence",
+      "body": "White Screen is an independent site. It has no affiliation with the makers of the devices or browsers it describes. They don’t sponsor or endorse the site. All trademarks belong to their respective owners."
     }
   ],
   "schema": {

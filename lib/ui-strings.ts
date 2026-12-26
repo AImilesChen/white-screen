@@ -21,7 +21,7 @@ const primary = {
   exitHint: "To exit, press Esc or click or tap the white surface.",
   limited: "Visible page only. Browser bars may remain.",
   full: "Fullscreen.",
-  opening: "Opening white screen…",
+  opening: "Opening display…",
   skip: "Skip to content",
   credit: "Made with ShipSite.ai",
   menu: "Menu",
