@@ -9,7 +9,7 @@ export default function HomePage({config,content,route}:NativeRouteProps){
   const t=uiStringsFor(config.language);
   const returnAction = <a className="ss-primary" href="#tool">{t.toolStart}</a>;
   return <><SiteHeader config={config} currentPath={route.path}/><main id="main" className="[&_p]:max-w-prose">
-    <HeroTool title={content.h1} intro={content.heroText}>
+    <HeroTool className="ss-display-intro" title={content.h1} intro={content.heroText}>
       <WhiteView t={t}/>
     </HeroTool>
     <Section id="lighting" title="White Screen for Light">
