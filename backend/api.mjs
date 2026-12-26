@@ -36,8 +36,9 @@ async function contact(request, db, ctx) {
   if (!data || typeof data.email !== 'string' || typeof data.message !== 'string' || Object.keys(data).length !== 2) return invalid();
   const email = data.email.trim(), message = data.message.trim();
   if (email.length>254 || !/^[^\s@]+@[^\s@.]+(?:\.[^\s@.]+)+$/.test(email) || !message || [...message].length>4000 || /\0/.test(message+email)) return invalid();
-  const result = await db.prepare('INSERT INTO shipsite_contact_messages (id,email,message,created_at) VALUES (?,?,?,?)')
-    .bind(crypto.randomUUID(),email,message,new Date().toISOString()).run();
+  const result = await db.prepare('INSERT INTO shipsite_contact_messages (id,email,message,created_at,path,payload) VALUES (?,?,?,?,?,?)')
+    .bind('msg_'+hex(crypto.getRandomValues(new Uint8Array(8))),email,message,new Date().toISOString(),
+      '/contact/',JSON.stringify({name:'',email,message})).run();
   return result.success ? reply(201,{ok:true}) : unavailable();
 }
 
