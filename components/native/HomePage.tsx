@@ -1,7 +1,8 @@
 import type { NativeRouteProps } from './registry';
 import { SiteHeader, SiteFooter } from '../site/SiteChrome';
-import { HeroTool, Section, Points, Closing, Faq } from '../Layout';
+import { HeroTool, Section, inline, Closing, Faq } from '../Layout';
 import { uiStringsFor } from '../../lib/ui-strings';
+import CheekExample from './CheekExample';
 import { WhiteView } from './WhiteView';
 
 export default function HomePage({config,content,route}:NativeRouteProps){
@@ -11,11 +12,30 @@ export default function HomePage({config,content,route}:NativeRouteProps){
     <HeroTool title={content.h1} intro={content.heroText}>
       <WhiteView t={t}/>
     </HeroTool>
+    <Section id="lighting" title="White Screen for Light">
+      <h3>Place the light beside your camera</h3>
+      <p>To use a white screen as a light source, prop a second device beside your webcam at eye level. Face the display toward you. For a white screen as a Zoom key light, start with the largest spare display you have and sit about an arm’s length away.</p>
+      <h3>Compare the shadow on one cheek</h3>
+      <p>Open your camera preview on the call device. With the second screen dark, look for a shadow beside your nose.</p>
+      <CheekExample/>
+      <p>Stay in the same spot. Open this page on the second device and select Show white screen. Compare that cheek in the preview. If the shadow still looks sharp, bring the light closer. If you lose detail in your skin, lower the display brightness.</p>
+      <h3>Reduce glare on glasses</h3>
+      <p>Look into the camera. If a white rectangle covers your eyes in the preview, raise the light slightly and tilt it down. Move it farther to the side until the reflection clears.</p>
+      <h3>What if you have only one screen?</h3>
+      <p>Full screen hides your call. On a computer, exit the white view and put a small call window beside a blank white document. On a phone, face a window instead so you can keep the call visible.</p>
+      <h3>Try the white light again</h3>
+      <p><a href="#tool">Return to the white screen tool</a> on the device you want to light up. It tries full screen first on this device. If unavailable, only the visible browser area turns white. Tap or press Escape to return.</p>
+    </Section>
     {content.sections.map(s=>s.id==='back-to-tool'?<div key={s.id}>
       {content.faq?.length?<Section title={t.faq}><Faq items={content.faq}/></Section>:null}
       <Closing id={s.id} title={s.title} line={s.body} action={returnAction}/>
-    </div>:<Section key={s.id} id={s.id==='tool'?'white-surface':s.id} title={s.title} lead={s.body} band={!!s.steps}>
-      <Points ordered={!!s.steps} items={(s.items??s.steps??[]).map(item=>({title:item.title,text:item.body}))}/>
+    </div>:<Section key={s.id} id={s.id==='tool'?'white-surface':s.id} title={s.title}>
+      <p>{inline(s.body??"" )}</p>
+      <figure><div className="ss-scroll"><table aria-label={s.title}>
+        <tbody>{(s.items??s.steps??[]).map((item,index)=><tr key={index}>
+          <td><strong>{s.steps ? `${index+1}. ` : null}{inline(item.title)}</strong> {inline(item.body)}</td>
+        </tr>)}</tbody>
+      </table></div></figure>
     </Section>)}
   </main><SiteFooter config={config}/></>;
 }
