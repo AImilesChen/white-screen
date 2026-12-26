@@ -1,0 +1,35 @@
+{
+  "title": "White Screen Contact",
+  "description": "Send the owner a message about a display test, a feature suggestion, or a privacy request.",
+  "h1": "Contact White Screen",
+  "heroText": "White Screen is an independent site run by its owner. Use the form to send a message. There’s no set reply time.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "report-a-problem",
+      "title": "Report a problem",
+      "body": "Include your device, browser, what you expected, and what happened. For example, tell us if browser controls stayed visible or if pressing Esc left you on the solid white surface."
+    },
+    {
+      "id": "suggest-a-feature",
+      "title": "Suggest an improvement",
+      "body": "Describe what you were trying to do and what would make that task easier."
+    },
+    {
+      "id": "privacy-requests",
+      "title": "Make a privacy request",
+      "body": "Read the [privacy policy](/privacy/) and say what you want corrected or deleted. If your request concerns an earlier message, include the email address you used for it."
+    },
+    {
+      "id": "support-limits",
+      "title": "Hardware support",
+      "body": "For help repairing a display or making a warranty claim, contact the manufacturer or seller."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Contact White Screen",
+    "url": "https://site.example/contact/"
+  }
+}

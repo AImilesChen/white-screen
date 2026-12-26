@@ -1,0 +1,130 @@
+{
+  "title": "White Screen — Free Fullscreen Display Test",
+  "description": "Show a free white screen to check your display. Use the visible page if fullscreen is unavailable, then return to where you started.",
+  "h1": "White Screen",
+  "heroText": "White Screen gives you a free, solid white (#FFFFFF) surface for a visual display test. No account is needed.",
+  "ctas": [
+    {
+      "label": "Show white screen",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "tool",
+      "title": "Open the white view",
+      "body": "Use Show white screen on the display you want to inspect. To exit, press Esc or click or tap the white surface. The tool restores the page, your scroll position, and keyboard focus.",
+      "items": [
+        {
+          "title": "Opening display…",
+          "body": "If the browser is still deciding whether to enter fullscreen, you can cancel and stay on the page."
+        },
+        {
+          "title": "Fullscreen",
+          "body": "The white surface takes over the area your browser gives it. The [Fullscreen Standard](https://fullscreen.spec.whatwg.org/) explains why the browser can still honor your preferences about whether to show its navigation controls."
+        },
+        {
+          "title": "Visible page",
+          "body": "If fullscreen is unavailable, the labeled white view fills the visible page only. The address bar and other browser controls sit outside that area, so don't count the strip behind them as inspected."
+        },
+        {
+          "title": "If fullscreen is blocked",
+          "body": "The [browser documentation on fullscreen](https://developer.mozilla.org/en-US/docs/Web/API/Element/requestFullscreen) explains why an embedded page may be denied permission. If you're inside another site or app, try opening the tool directly in a browser tab."
+        }
+      ]
+    },
+    {
+      "id": "display-check",
+      "title": "Check the display",
+      "body": "Use the white background as a reference when you first set up a monitor or when you notice a mark during ordinary use. Work through the panel in order so you know what you've actually looked at.",
+      "steps": [
+        {
+          "title": "Start with the right display",
+          "body": "If you have a laptop and an external monitor, move the browser window onto the monitor you want to check before you start. For a second monitor, repeat on that screen rather than assuming the first result applies to both."
+        },
+        {
+          "title": "Take in the whole panel",
+          "body": "Sit where you normally work. Look at the center first, then compare the broad areas to its left and right. Notice whether a patch stands out at normal viewing distance before leaning in to inspect smaller marks."
+        },
+        {
+          "title": "Sweep in bands",
+          "body": "Start at the top left and scan across to the right. Drop down a band and scan back. Continue to the bottom, then check the corners and the white area next to the bezel. Skip any area covered by a prompt."
+        },
+        {
+          "title": "Place a mark before moving on",
+          "body": "If you see a speck, note its position relative to the edges. For example, write ‘a finger-width below the top edge, just left of center.’ That gives you a place to look again without drawing on or touching the panel."
+        },
+        {
+          "title": "Check for dust or smudges",
+          "body": "Look at the same spot with the display off and room light falling across the surface. A mark you can still see may be on the outside. Follow the display maker's cleaning instructions before checking that spot again."
+        },
+        {
+          "title": "Look for dead pixels",
+          "body": "A tiny dark point on white is worth checking again after you've ruled out surface dirt. A point that stays in the same place across different apps points to a different problem than one that moves when you drag a window."
+        },
+        {
+          "title": "Change your viewing angle",
+          "body": "If a whole area looks dull, shift your head slightly without moving the display. See whether the area stays put or changes with your angle. Reflections and the way some panels look from the side can affect that comparison."
+        },
+        {
+          "title": "Write down what you saw",
+          "body": "If you need to explain the issue to a seller or repair service, note the display model, the location and appearance of the mark, and whether you see it during ordinary use. Describe the observation rather than guessing at the cause."
+        }
+      ]
+    },
+    {
+      "id": "controls-and-limits",
+      "title": "Know what white can show",
+      "body": "This is a visual check, not a diagnosis, repair, or calibration. A clean-looking white field tells you how the inspected area looked under those conditions, not how the panel behaves on every color or in motion.",
+      "items": [
+        {
+          "title": "Brightness stays with your device",
+          "body": "The white value describes the color the page asks for, not the light your display emits. If you compare two screens, write down their screen brightness settings first rather than treating the same white value as a brightness match."
+        },
+        {
+          "title": "A warm tint can come from settings",
+          "body": "If the entire panel looks yellow rather than showing a local patch, check whether your device has a night setting or a warm color preset enabled. Note those settings before comparing its whites with another device."
+        },
+        {
+          "title": "Temporary screen lighting",
+          "body": "For a video call, the white view can act as a fill light if you have a spare display. Face it toward you and judge the effect in your camera preview. The light comes from that display, not your camera or a flash."
+        },
+        {
+          "title": "Use a short reading light",
+          "body": "If you're reading a paper note in a dim room, you can angle it toward the lit display. Move the paper until it's readable without glare. For longer reading, use a lamp you can aim without looking into the light source."
+        },
+        {
+          "title": "Keep a separate copy of your notes",
+          "body": "The white view is a temporary surface, not a report or a downloadable background. If you're checking a new purchase, keep your own notes with the order details so you can find them later."
+        },
+        {
+          "title": "When the screen is already blank",
+          "body": "If the device shows nothing but white before you open the tool, this page cannot help you recover the picture. Use the device maker's support instructions for a display that won't show its usual content."
+        },
+        {
+          "title": "Who runs this site",
+          "body": "White Screen is an independent site run by its owner. Read the [privacy notice](/privacy/) for how the site counts use."
+        }
+      ]
+    },
+    {
+      "id": "back-to-tool",
+      "title": "Ready to check?",
+      "body": "[Back to Show white screen](#tool)"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "White Screen",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Web browser",
+    "url": "https://site.example/",
+    "offers": {
+      "@type": "Offer",
+      "price": 0,
+      "priceCurrency": "USD"
+    }
+  }
+}

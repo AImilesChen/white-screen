@@ -1,0 +1,16 @@
+{
+  "name": "White Screen",
+  "short_name": "White Screen",
+  "description": "Show a pure white screen for a visual display check. If fullscreen is unavailable, use the browser's visible page area and exit back to the tool.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#80d5fa",
+  "theme_color": "#80d5fa",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

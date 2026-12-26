@@ -1,0 +1,38 @@
+{
+  "title": "White Screen Privacy",
+  "description": "See what stays in your browser, what White Screen counts, and how to send a privacy request.",
+  "h1": "White Screen Privacy",
+  "heroText": "White Screen is an independent site run by its owner. This notice explains what happens when you use the [display tool](/).",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "on-your-device",
+      "title": "What stays in your browser",
+      "body": "Your browser draws the display view and holds your place on the page only for the active session so it can return you there. The tool does not ask for files or text, and it does not upload the display view."
+    },
+    {
+      "id": "usage-counts",
+      "title": "What the site counts",
+      "body": "The site counts openings and returns in aggregate without collecting visitor identifiers for those counts. Read the [cookie notice](/cookies/) for details on browser storage."
+    },
+    {
+      "id": "privacy-requests",
+      "title": "Privacy requests",
+      "body": "Use the [contact form](/contact/) to ask about access, correction, or deletion. Tell us what information your request concerns, but do not send passwords or other sensitive details."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "White Screen Privacy",
+    "url": "https://site.example/privacy/",
+    "author": {
+      "@type": "Organization",
+      "name": "White Screen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "White Screen"
+    }
+  }
+}

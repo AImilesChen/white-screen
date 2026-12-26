@@ -1,0 +1,30 @@
+{
+  "title": "White Screen Terms of Use",
+  "description": "Read the terms for using the display test, including its limits and your responsibilities when using it.",
+  "h1": "Terms of Use",
+  "heroText": "White Screen is an independent site run by its owner. These terms apply to your use of the site.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "display-check-limits",
+      "title": "Display check limits",
+      "body": "The [fullscreen display test](/) gives you a plain surface for a visual check, not a hardware diagnosis. A spot could be dust rather than a faulty pixel."
+    },
+    {
+      "id": "responsible-use",
+      "title": "Responsible use",
+      "body": "Set screen brightness to a level that is comfortable for you and stop if the light causes discomfort. Do not use the site to send spam, interfere with its operation, or break the law."
+    },
+    {
+      "id": "availability",
+      "title": "Availability",
+      "body": "Some browsers may show the visible page fallback instead of native fullscreen. The site is provided as is; these terms do not limit any rights you have under applicable law."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "White Screen Terms of Use",
+    "url": "https://site.example/terms/"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "title": "White Screen Cookies",
+  "description": "Learn what cookies are, how to inspect or remove them in your browser, and where to find the privacy policy.",
+  "h1": "Cookies",
+  "heroText": "White Screen is an independent site run by its owner. This page explains how to manage cookies for this site in your browser.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-cookies-are",
+      "title": "What cookies are",
+      "body": "A cookie is a small piece of data a website can ask your browser to save. When the browser sends it back on a later request, the site can use it to remember information between visits."
+    },
+    {
+      "id": "manage-cookies",
+      "title": "Manage cookies",
+      "body": "Look in your browser’s privacy settings for cookies or site data. From there, you can check what is stored for this site and remove it without clearing data for other sites."
+    },
+    {
+      "id": "privacy-policy",
+      "title": "More about privacy",
+      "body": "For information about messages you send to the owner, see the [privacy policy](/privacy/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "White Screen Cookies",
+    "url": "https://site.example/cookies/"
+  }
+}
