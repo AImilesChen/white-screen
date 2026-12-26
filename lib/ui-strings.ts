@@ -17,7 +17,24 @@
 
 /** Every string the site's code uses, in the primary language. */
 const primary = {
-  // toolStart: "Start",
+  toolStart: "Show white screen",
+  exitHint: "To exit, press Esc or click or tap the white surface.",
+  limited: "Visible page only. Browser bars may remain.",
+  full: "Fullscreen.",
+  opening: "Opening white screen…",
+  skip: "Skip to content",
+  credit: "Made with ShipSite.ai",
+  menu: "Menu",
+  contact: "Contact",
+  email: "Reply email",
+  message: "Message",
+  send: "Send message",
+  sending: "Sending…",
+  sent: "Your message has been sent.",
+  failed: "We couldn’t save your message. Please try again later.",
+  invalid: "Check your email address and enter a message of up to 4,000 characters.",
+  limitedContact: "Too many attempts. Please try again later.",
+  faq: "Frequently asked questions",
   // toolErrorTooLarge: "This file is over {limit}. Trim it or pick a smaller one.",
 } satisfies Record<string, string>;
 

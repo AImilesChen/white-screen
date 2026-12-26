@@ -1,30 +1,25 @@
 {
-  "title": "White Screen Cookies",
-  "description": "Learn what cookies are, how to inspect or remove them in your browser, and where to find the privacy policy.",
-  "h1": "Cookies",
-  "heroText": "White Screen is an independent site run by its owner. This page explains how to manage cookies for this site in your browser.",
+  "title": "Cookie Policy — White Screen",
+  "description": "Cookie Policy for White Screen: data practices, commitments, and how to reach the operator.",
+  "h1": "Cookie Policy",
+  "heroText": "This page states the cookie policy for White Screen. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "what-cookies-are",
-      "title": "What cookies are",
-      "body": "A cookie is a small piece of data a website can ask your browser to save. When the browser sends it back on a later request, the site can use it to remember information between visits."
+      "id": "cookies",
+      "title": "Cookies",
+      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
     },
     {
-      "id": "manage-cookies",
-      "title": "Manage cookies",
-      "body": "Look in your browser’s privacy settings for cookies or site data. From there, you can check what is stored for this site and remove it without clearing data for other sites."
-    },
-    {
-      "id": "privacy-policy",
-      "title": "More about privacy",
-      "body": "For information about messages you send to the owner, see the [privacy policy](/privacy/)."
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "White Screen Cookies",
-    "url": "https://site.example/cookies/"
+    "name": "Cookie Policy",
+    "dateModified": "2026-12-26"
   }
 }
