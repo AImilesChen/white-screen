@@ -1,5 +1,5 @@
 import type { NativeRouteProps } from './registry';
-import { SiteHeader, SiteFooter } from '../site/SiteChrome';
+import { SiteHeader, SiteFooter } from '../site/NativeSiteChrome';
 import { HeroTool, Section, inline, Closing, Faq } from '../Layout';
 import { uiStringsFor } from '../../lib/ui-strings';
 import CheekExample from './CheekExample';
@@ -8,7 +8,7 @@ import { WhiteView } from './WhiteView';
 export default function HomePage({config,content,route}:NativeRouteProps){
   const t=uiStringsFor(config.language);
   const returnAction = <a className="ss-primary" href="#tool">{t.toolStart}</a>;
-  return <><SiteHeader config={config} currentPath={route.path}/><main id="main">
+  return <><SiteHeader config={config} currentPath={route.path}/><main id="main" className="[&_p]:max-w-prose">
     <HeroTool title={content.h1} intro={content.heroText}>
       <WhiteView t={t}/>
     </HeroTool>
@@ -25,6 +25,7 @@ export default function HomePage({config,content,route}:NativeRouteProps){
       <p>Full screen hides your call. On a computer, exit the white view and put a small call window beside a blank white document. On a phone, face a window instead so you can keep the call visible.</p>
       <h3>Try the white light again</h3>
       <p><a href="#tool">Return to the white screen tool</a> on the device you want to light up. It tries full screen first on this device. If unavailable, only the visible browser area turns white. Tap or press Escape to return.</p>
+      <p><a href="https://developer.mozilla.org/en-US/docs/Web/API/Element/requestFullscreen">MDN: How browser fullscreen works</a></p>
     </Section>
     {content.sections.map(s=>s.id==='back-to-tool'?<div key={s.id}>
       {content.faq?.length?<Section title={t.faq}><Faq items={content.faq}/></Section>:null}
@@ -36,6 +37,12 @@ export default function HomePage({config,content,route}:NativeRouteProps){
           <td><strong>{s.steps ? `${index+1}. ` : null}{inline(item.title)}</strong> {inline(item.body)}</td>
         </tr>)}</tbody>
       </table></div></figure>
+      {s.id==='display-check' && <>
+        {/* The sweep illustrates the path already described by the steps. */}
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/images/sweep.png" alt="" width={900} height={300} loading="lazy"/>
+        <p><a href="https://www.eizo.be/monitor-test/">EIZO Monitor Test</a></p>
+      </>}
     </Section>)}
   </main><SiteFooter config={config}/></>;
 }

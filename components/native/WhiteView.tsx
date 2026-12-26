@@ -89,7 +89,7 @@ export function WhiteView({t}:{t:UiStrings}) {
   const status=mode==='visible-page'?t.limited:mode==='fullscreen'?t.full:t.opening;
   return <ToolFrame id="tool" state={mode===null?'idle':mode==='opening'?'working':'result'}>
     <div className="ss-tool-part" data-capability="white-view" data-operation="white-view" data-state={mode===null?"idle":mode==="opening"?"working":"result"}>
-    <PrimaryAction data-tool-primary="white-view" onClick={e=>launch.current(e.currentTarget)}>
+    <PrimaryAction data-jtbd-action="white-view" data-tool-primary="white-view" onClick={e=>launch.current(e.currentTarget)}>
       <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><path stroke="currentColor" strokeWidth="3" fill="none" d="M9 3H3V9M15 3H21V9M3 15V21H9M15 21H21V15"/></svg>{mode==='opening'?t.opening:t.toolStart}</PrimaryAction>
     <p className="ss-hint">{t.exitHint}</p>
     <button ref={device} className="white-view" type="button" hidden={!mode} data-white={mode?'':undefined} data-mode={mode??undefined} data-tool-output={mode && mode!=='opening'?'white-view':undefined} aria-label={`${status} ${t.exitHint}`} onPointerMove={()=>{if(mode==='visible-page')reveal.current()}} onClick={()=>close.current()}>
