@@ -515,5 +515,8 @@
       ]
     }
   ],
-  "footerNote": "White Screen is an independent site run by its owner."
+  "footerNote": "White Screen is an independent site run by its owner.",
+  "analyticsTags": {
+    "ga4": "G-JS9VNKECPW"
+  }
 }
