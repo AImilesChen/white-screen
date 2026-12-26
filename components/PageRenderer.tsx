@@ -428,7 +428,9 @@ export function PageRenderer({ route, content, config, locale }: { route: Route;
             notice, sign-in, checkout, analytics and ads are the site's own
             code (owner 2026-11-20); QA measures each outcome. */}
         {NativeInterior ? <NativeInterior route={route} content={content} config={pageConfig(renderConfig)} /> : null}
-        <AnalyticsTags />
+        {process.env.NEXT_PUBLIC_BUILD_ENV === "production" && config.analyticsTags && (
+          <AnalyticsTags analyticsTags={config.analyticsTags} />
+        )}
       </body>
     </html>
   );

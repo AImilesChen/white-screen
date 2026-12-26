@@ -1,15 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
-import siteConfig from "../lib/site-config.json";
-
-type Tags = {
-  ga4?: string;
-  gtm?: string;
-  clarity?: string;
-  cloudflare?: string;
-  plausible?: { src: string; domain: string };
-};
+import type { SiteConfig } from "../lib/site-config";
 
 declare global {
   interface Window {
@@ -29,12 +21,11 @@ function load(src: string, attributes: Record<string, string> = {}, bootstrap?: 
   document.head.appendChild(script);
 }
 
-export default function AnalyticsTags() {
+export default function AnalyticsTags({ analyticsTags }: Pick<SiteConfig, "analyticsTags">) {
   useEffect(() => {
     if (process.env.NEXT_PUBLIC_BUILD_ENV !== "production") return;
-    const tags = (siteConfig as { analyticsTags?: Tags }).analyticsTags;
-    if (!tags) return;
-    const { ga4, clarity, gtm, cloudflare, plausible } = tags;
+    if (!analyticsTags) return;
+    const { ga4, clarity, gtm, cloudflare, plausible } = analyticsTags;
     if (ga4) {
       load(`https://www.googletagmanager.com/gtag/js?id=${ga4}`, {}, () => {
         window.dataLayer = window.dataLayer || [];
@@ -69,6 +60,6 @@ export default function AnalyticsTags() {
         // Ignore an invalid optional script URL.
       }
     }
-  }, []);
+  }, [analyticsTags]);
   return null;
 }
