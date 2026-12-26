@@ -6,349 +6,216 @@
   "language": "en",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "White Screen — Free Fullscreen Display Test",
-    "description": "Show a free white screen to check your display. Use the visible page if fullscreen is unavailable, then return to where you started.",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "White Screen",
-    "role": "home",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "3c4c174a7782230e81d062169d04a8f4fad03ca77306cd00be06654ae0bc59f6",
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:309012d82bc69733d1e7f853ca27da56ffbcf4244eacf5ef5d9fec0678e4db2e",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-26"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "White Screen Privacy",
-    "description": "See what stays in your browser, what White Screen counts, and how to send a privacy request.",
-    "index": false,
-    "canonical": "/privacy/",
-    "navLabel": "Privacy",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/privacy/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "81c5e4b8d10055bf6ca1d1a9d3172ba9d91ddae507344ca7aac10ad928f9e062",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:ec3cb2dcc160b88ce691425ede98481d2005a9d9f0dd3d8d1cd7ac53b86653e0",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-26"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "White Screen Contact",
-    "description": "Send the owner a message about a display test, a feature suggestion, or a privacy request.",
-    "index": false,
-    "canonical": "/contact/",
-    "navLabel": "White Screen Contact",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/contact/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "1f6edf05676c5aa4feb09da9f7e789a2c1d0d6c673c579ae78605ef4de682c8f",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:07ff3f0bdb09c4faa99a31692956ec139eb8930dbe78ad8eafb152d82e45c7e5",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-26"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "White Screen Terms of Use",
-    "description": "Read the terms for using the display test, including its limits and your responsibilities when using it.",
-    "index": false,
-    "canonical": "/terms/",
-    "navLabel": "White Screen Terms of Use",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/terms/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "81c5e4b8d10055bf6ca1d1a9d3172ba9d91ddae507344ca7aac10ad928f9e062",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:cea19d5d4cd6eaf6bedaade52db0a91f7d43fd653aa5458cbd2348428a2bb0c0",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-26"
-  },
-  {
-    "path": "/cookies/",
-    "contentKey": "cookies",
-    "title": "White Screen Cookies",
-    "description": "Learn what cookies are, how to inspect or remove them in your browser, and where to find the privacy policy.",
-    "index": false,
-    "canonical": "/cookies/",
-    "navLabel": "White Screen Cookies",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/cookies/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "81c5e4b8d10055bf6ca1d1a9d3172ba9d91ddae507344ca7aac10ad928f9e062",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:cea83ce23055f6bc7df3f5583b76086bad6160c5f847d9147c65ed3ca279239d",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-26"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "White Screen — Free Fullscreen Display Test",
+      "description": "Show a free white screen to check your display. Use the visible page if fullscreen is unavailable, then return to where you started.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "White Screen",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "3c4c174a7782230e81d062169d04a8f4fad03ca77306cd00be06654ae0bc59f6",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:309012d82bc69733d1e7f853ca27da56ffbcf4244eacf5ef5d9fec0678e4db2e",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-26"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "White Screen Privacy",
+      "description": "See what stays in your browser, what White Screen counts, and how to send a privacy request.",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "81c5e4b8d10055bf6ca1d1a9d3172ba9d91ddae507344ca7aac10ad928f9e062",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:ec3cb2dcc160b88ce691425ede98481d2005a9d9f0dd3d8d1cd7ac53b86653e0",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-26"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "White Screen Contact",
+      "description": "Send the owner a message about a display test, a feature suggestion, or a privacy request.",
+      "index": false,
+      "canonical": "/contact/",
+      "navLabel": "White Screen Contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "1f6edf05676c5aa4feb09da9f7e789a2c1d0d6c673c579ae78605ef4de682c8f",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:07ff3f0bdb09c4faa99a31692956ec139eb8930dbe78ad8eafb152d82e45c7e5",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-26"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "White Screen Terms of Use",
+      "description": "Read the terms for using the display test, including its limits and your responsibilities when using it.",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "White Screen Terms of Use",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "81c5e4b8d10055bf6ca1d1a9d3172ba9d91ddae507344ca7aac10ad928f9e062",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:cea19d5d4cd6eaf6bedaade52db0a91f7d43fd653aa5458cbd2348428a2bb0c0",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-26"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "White Screen Cookies",
+      "description": "Learn what cookies are, how to inspect or remove them in your browser, and where to find the privacy policy.",
+      "index": false,
+      "canonical": "/cookies/",
+      "navLabel": "White Screen Cookies",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "81c5e4b8d10055bf6ca1d1a9d3172ba9d91ddae507344ca7aac10ad928f9e062",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:cea83ce23055f6bc7df3f5583b76086bad6160c5f847d9147c65ed3ca279239d",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-26"
+    }
+  ],
   "nav": [
-  {
-    "label": "White Screen",
-    "href": "/"
-  },
-  {
-    "label": "White Screen Contact",
-    "href": "/contact/"
-  }
-],
+    {
+      "label": "White Screen",
+      "href": "/"
+    },
+    {
+      "label": "White Screen Contact",
+      "href": "/contact/"
+    }
+  ],
   "navGroups": [],
   "navMore": [],
   "design": {
-  "background": "#80d5fa",
-  "surface": "#ffffff",
-  "text": "#082d42",
-  "accent": "#005777",
-  "font": "system-ui, sans-serif"
-},
-  "visual": {
-  "sectionSequence": [],
-  "density": "spacious",
-  "motion": "responsive",
-  "motionMotifs": [],
-  "typeScale": 1.28,
-  "headingWeight": 700,
-  "headingCase": "none",
-  "contentMeasure": 80,
-  "maxWidth": 1200,
-  "colors": {
     "background": "#80d5fa",
     "surface": "#ffffff",
     "text": "#082d42",
     "accent": "#005777",
-    "secondary": "#346177",
-    "gradient": {
-      "angle": 150,
-      "from": "#71c6ea",
-      "to": "#5aafd3"
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "sectionSequence": [],
+    "density": "spacious",
+    "motion": "responsive",
+    "motionMotifs": [],
+    "typeScale": 1.28,
+    "headingWeight": 700,
+    "headingCase": "none",
+    "contentMeasure": 80,
+    "maxWidth": 1200,
+    "colors": {
+      "background": "#80d5fa",
+      "surface": "#ffffff",
+      "text": "#082d42",
+      "accent": "#005777",
+      "secondary": "#346177",
+      "gradient": {
+        "angle": 150,
+        "from": "#71c6ea",
+        "to": "#5aafd3"
+      },
+      "font": "'Albert Sans', sans-serif",
+      "headingFont": "'Albert Sans', sans-serif"
     },
-    "font": "'Albert Sans', sans-serif",
-    "headingFont": "'Albert Sans', sans-serif"
-  },
-  "variantDefaults": {},
-  "aestheticDirection": "",
-  "customDialect": {
-    "space": {
-      "related": 1,
-      "group": 1,
-      "section": 1
+    "variantDefaults": {},
+    "aestheticDirection": "",
+    "customDialect": {
+      "space": {
+        "related": 1,
+        "group": 1,
+        "section": 1
+      },
+      "headingTracking": "-0.04em"
     },
-    "headingTracking": "-0.04em"
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "Know what white can show",
+      "lede": "White Screen gives you a free, solid white (#FFFFFF) surface for a visual display test."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
   },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "Know what white can show",
-    "lede": "White Screen gives you a free, solid white (#FFFFFF) surface for a visual display test."
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
   "composition": {
-  "root": {
-    "type": "shell",
-    "children": [
-      {
-        "type": "nav"
-      },
-      {
-        "type": "stack",
-        "children": [
-          {
-            "type": "hero"
-          },
-          {
-            "type": "tool",
-            "variant": "天青四角退去的纯白面",
-            "source": "tool",
-            "capability": "white-view"
-          }
-        ]
-      },
-      {
-        "type": "prose",
-        "source": "tool"
-      },
-      {
-        "type": "group",
-        "children": [
-          {
-            "type": "steps",
-            "source": "display-check"
-          },
-          {
-            "type": "media",
-            "source": "display-check"
-          }
-        ]
-      },
-      {
-        "type": "prose",
-        "source": "controls-and-limits"
-      },
-      {
-        "type": "actions",
-        "source": "back-to-tool"
-      },
-      {
-        "type": "footer"
-      }
-    ]
-  }
-},
-  "routeCompositions": {
-  "/contact/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "actions",
-          "variant": "站内联系表单及发送反馈"
-        },
-        {
-          "type": "prose"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/privacy/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "prose"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/terms/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "prose"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/cookies/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "prose"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/": {
     "root": {
       "type": "shell",
       "children": [
@@ -399,109 +266,254 @@
         }
       ]
     }
-  }
-},
-  "capabilities": [],
-  "toolSpecs": [
-  {
-    "id": "white-view",
-    "title": "White Screen",
-    "jtbd": "On activation, show a pure white (#FFFFFF) native fullscreen surface or a labeled visible-page fallback if fullscreen is unavailable, and on exit restore the page, scroll position, and focus.",
-    "inputs": [],
-    "output": {
-      "label": "White surface",
-      "description": "白面使用 [data-white]，开启后标明模式，整面可退出"
-    },
-    "acceptance": [
-      {
-        "id": "open-return",
-        "given": {},
-        "expect": [],
-        "actions": [
+  },
+  "routeCompositions": {
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
           {
-            "do": "click",
-            "target": "@primary"
+            "type": "nav"
           },
           {
-            "do": "wait",
-            "ms": 1200
+            "type": "hero"
           },
           {
-            "do": "assert-count",
-            "target": "[data-white]:is(:fullscreen,[data-mode=visible-page])",
-            "min": 1
+            "type": "actions",
+            "variant": "站内联系表单及发送反馈"
           },
           {
-            "do": "click",
-            "target": "[data-white]"
+            "type": "prose"
           },
           {
-            "do": "wait",
-            "ms": 350
-          },
-          {
-            "do": "assert-count",
-            "target": ".ss-primary:focus",
-            "min": 1
+            "type": "footer"
           }
         ]
       }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "stack",
+            "children": [
+              {
+                "type": "hero"
+              },
+              {
+                "type": "tool",
+                "variant": "天青四角退去的纯白面",
+                "source": "tool",
+                "capability": "white-view"
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "source": "tool"
+          },
+          {
+            "type": "group",
+            "children": [
+              {
+                "type": "steps",
+                "source": "display-check"
+              },
+              {
+                "type": "media",
+                "source": "display-check"
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "source": "controls-and-limits"
+          },
+          {
+            "type": "actions",
+            "source": "back-to-tool"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
+  "capabilities": [],
+  "toolSpecs": [
+    {
+      "id": "white-view",
+      "title": "White Screen",
+      "jtbd": "On activation, show a pure white (#FFFFFF) native fullscreen surface or a labeled visible-page fallback if fullscreen is unavailable, and on exit restore the page, scroll position, and focus.",
+      "inputs": [],
+      "output": {
+        "label": "White surface",
+        "description": "白面使用 [data-white]，开启后标明模式，整面可退出"
+      },
+      "acceptance": [
+        {
+          "id": "open-return",
+          "given": {},
+          "expect": [],
+          "actions": [
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "wait",
+              "ms": 1200
+            },
+            {
+              "do": "assert-count",
+              "target": "[data-white]:is(:fullscreen,[data-mode=visible-page])",
+              "min": 1
+            },
+            {
+              "do": "click",
+              "target": "[data-white]"
+            },
+            {
+              "do": "wait",
+              "ms": 350
+            },
+            {
+              "do": "assert-count",
+              "target": ".ss-primary:focus",
+              "min": 1
+            }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "本机绘制，不上传画面"
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [],
+    "toolPromises": [
+      "On activation, show a pure white (#FFFFFF) native fullscreen surface or a labeled visible-page fallback if fullscreen is unavailable, and on exit restore the page, scroll position, and focus."
     ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "本机绘制，不上传画面"
-  }
-],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["On activation, show a pure white (#FFFFFF) native fullscreen surface or a labeled visible-page fallback if fullscreen is unavailable, and on exit restore the page, scroll position, and focus."],"requiresAuth":false,"requiresBilling":false},
+    "requiresAuth": false,
+    "requiresBilling": false
+  },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": null,
-  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
   "demandSelectionHash": "1d74512f9369b9ddc3d3a4fd9f88a749186dac059fae358921f2e17b15316e84",
   "assetPlan": [],
   "recipeCss": ":root{--background:#80d5fa;--surface:#ffffff;--surface-alt:#e0f5ff;--text:#082d42;--accent:#005777;--on-accent:#ffffff;--line:#346177;--radius:16px}body{background:var(--background);color:var(--text);font-family:'Albert Sans',sans-serif;line-height:1.55}.ss-tool{background:white;border:none;border-radius:var(--radius)}.ss-tool-part{text-align:center;align-content:center;min-block-size:48svh}.ss-primary{background:var(--accent);color:white;border-radius:var(--radius);transition:background-color .14s}.ss-primary:hover{background:#00425d}.ss-primary:active{background:#082d42;transform:translateY(2px)}.ss-primary:disabled{opacity:.55}:focus-visible{outline:3px solid #082d42;outline-offset:4px}@media(prefers-reduced-motion:reduce){.ss-primary:active{transform:none}.ss-primary{transition:none}}",
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "white-view"
+    "executableCapabilityIds": [
+      "white-view"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;700&display=swap"
   ],
-  "authE2E": false,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;700&display=swap"],
   "ogImage": null,
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-  {
-    "title": "Display",
-    "links": [
-      {
-        "label": "White Screen",
-        "href": "/"
-      },
-      {
-        "label": "Contact White Screen",
-        "href": "/contact/"
-      }
-    ]
-  },
-  {
-    "title": "Policies",
-    "links": [
-      {
-        "label": "Privacy",
-        "href": "/privacy/"
-      },
-      {
-        "label": "Terms",
-        "href": "/terms/"
-      },
-      {
-        "label": "Cookies",
-        "href": "/cookies/"
-      }
-    ]
-  }
-],
+    {
+      "title": "Display",
+      "links": [
+        {
+          "label": "White Screen",
+          "href": "/"
+        },
+        {
+          "label": "Contact White Screen",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Policies",
+      "links": [
+        {
+          "label": "Privacy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookies",
+          "href": "/cookies/"
+        }
+      ]
+    }
+  ],
   "footerNote": "White Screen is an independent site run by its owner."
 }
