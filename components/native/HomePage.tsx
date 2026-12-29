@@ -43,20 +43,26 @@ export default function HomePage({config,content,route}:NativeRouteProps){
       <Closing id={s.id} title={s.title} line={s.body} action={returnAction}/>
     </div>:s.id==='display-check'?<Section key={s.id} id={s.id} title={s.title}>
       <p>{inline(s.body)}</p>
-      <div className="ss-field">
-        <label className="ss-field-label" htmlFor="spot-location">Spot location (replace this example with yours)</label>
-        <div className="ss-field-control">
-          <textarea id="spot-location" className="rounded border border-current p-2" rows={2} defaultValue="A thumb’s width from the right edge, halfway down."/>
+      <div className="ss-switcher">
+        <div className="ss-flow">
+          <div className="ss-field">
+            <label className="ss-field-label" htmlFor="spot-location">Spot location (replace this example with yours)</label>
+            <div className="ss-field-control">
+              <textarea id="spot-location" className="rounded border border-current p-2" rows={2} defaultValue="A thumb’s width from the right edge, halfway down."/>
+            </div>
+          </div>
+          <ol className="ss-flow list-decimal ps-6">
+            {s.steps?.map((item,index)=><li key={index}><strong>{inline(item.title)}.</strong> {inline(item.body)}</li>)}
+          </ol>
+          <p><a href="#tool">Return to the white screen tool</a></p>
+        </div>
+        <div className="ss-flow">
+          {/* The sweep illustrates the path already described by the steps. */}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/images/sweep.png" alt="" width={900} height={300} loading="lazy"/>
+          <p><a href="https://www.eizo.be/monitor-test/">EIZO Monitor Test</a></p>
         </div>
       </div>
-      <ol className="ss-flow list-decimal ps-6">
-        {s.steps?.map((item,index)=><li key={index}><strong>{inline(item.title)}.</strong> {inline(item.body)}</li>)}
-      </ol>
-      <p><a href="#tool">Return to the white screen tool</a></p>
-      {/* The sweep illustrates the path already described by the steps. */}
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src="/images/sweep.png" alt="" width={900} height={300} loading="lazy"/>
-      <p><a href="https://www.eizo.be/monitor-test/">EIZO Monitor Test</a></p>
     </Section>:<Section key={s.id} id={s.id==='tool'?'white-surface':s.id} title={s.title}>
       <p>{inline(s.body??"" )}</p>
       <figure><div className="ss-scroll"><table aria-label={s.title}>

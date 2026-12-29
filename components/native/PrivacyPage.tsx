@@ -3,14 +3,14 @@ import {SiteHeader,SiteFooter} from '../site/NativeSiteChrome';
 import {Section, inline} from '../Layout';
 
 function RetentionTable(){
-  return <table className="policy-table">
+  return <div className="ss-scroll"><table className="policy-table">
       <caption>When records are deleted</caption>
       <thead><tr><th scope="col">Record</th><th scope="col">Cleared</th></tr></thead>
       <tbody>
         <tr><th scope="row">Message and email</th><td>After the request and any follow-up</td></tr>
-        <tr><th scope="row">Submission count</th><td>After the ten-minute window</td></tr>
+        <tr><th scope="row" className="whitespace-nowrap">Submission count</th><td>After the ten-minute window</td></tr>
       </tbody>
-    </table>;
+    </table></div>;
 }
 
 export default function PrivacyPage({config,route,content}:NativeRouteProps){
