@@ -4,7 +4,6 @@ import {Section, inline} from '../Layout';
 
 function WhiteViewPreview(){
   return <figure className="policy-preview">
-      <div aria-hidden="true"/>
       <figcaption>The white view: a surface to inspect by eye, not a diagnosis.</figcaption>
     </figure>;
 }

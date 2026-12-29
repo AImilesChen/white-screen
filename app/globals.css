@@ -79,4 +79,3 @@ main :is(h1 + .ss-lead, .ss-hero-intro > p) { text-wrap: balance }
 .policy-table caption { text-align: start; font-weight: 600; }
 .policy-table :is(th, td) { text-align: start; padding: var(--space-xs); border-block-end: 1px solid var(--line); }
 .policy-preview { display: grid; justify-items: center; gap: var(--ss-related); padding: var(--ss-related); text-align: center; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface-alt); }
-.policy-preview > div { inline-size: 100%; block-size: var(--ss-section); background: white; border: 1px solid var(--line); border-radius: var(--radius); }
