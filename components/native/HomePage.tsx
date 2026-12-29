@@ -1,6 +1,6 @@
 import type { NativeRouteProps } from './registry';
 import { SiteHeader, SiteFooter } from '../site/NativeSiteChrome';
-import { HeroTool, Section, inline, Closing, Faq } from '../Layout';
+import { Section, inline, Closing, Faq } from '../Layout';
 import { uiStringsFor } from '../../lib/ui-strings';
 import CheekExample from './CheekExample';
 import { WhiteView } from './WhiteView';
@@ -9,9 +9,14 @@ export default function HomePage({config,content,route}:NativeRouteProps){
   const t=uiStringsFor(config.language);
   const returnAction = <a className="ss-primary" href="#tool">{t.toolStart}</a>;
   return <><SiteHeader config={config} currentPath={route.path}/><main id="main" className="[&_p]:max-w-prose">
-    <HeroTool className="ss-display-intro" title={content.h1} intro={content.heroText}>
-      <WhiteView t={t}/>
-    </HeroTool>
+    <section className="ss-hero ss-lines ss-display-intro">
+      <div className="ss-hero-head">
+        <h1>{content.h1}</h1>
+        <p className="ss-hint">Open a plain white view to check your display.</p>
+      </div>
+      <div className="ss-hero-tool"><WhiteView t={t}/></div>
+      <div className="ss-hero-intro"><p>{inline(content.heroText)}</p></div>
+    </section>
     <Section id="lighting" title="White Screen for Light">
       <div className="ss-switcher">
         <div className="ss-flow">
@@ -36,12 +41,23 @@ export default function HomePage({config,content,route}:NativeRouteProps){
     {content.sections.map(s=>s.id==='back-to-tool'?<div key={s.id}>
       {content.faq?.length?<Section title={t.faq}><Faq items={content.faq}/></Section>:null}
       <Closing id={s.id} title={s.title} line={s.body} action={returnAction}/>
-    </div>:<Section key={s.id} id={s.id==='tool'?'white-surface':s.id} title={s.title} aside={s.id==='display-check' ? <>
+    </div>:s.id==='display-check'?<Section key={s.id} id={s.id} title={s.title}>
+      <p>{inline(s.body)}</p>
+      <div className="ss-field">
+        <label className="ss-field-label" htmlFor="spot-location">Spot location (replace this example with yours)</label>
+        <div className="ss-field-control">
+          <textarea id="spot-location" className="rounded border border-current p-2" rows={2} defaultValue="A thumb’s width from the right edge, halfway down."/>
+        </div>
+      </div>
+      <ol className="ss-flow list-decimal ps-6">
+        {s.steps?.map((item,index)=><li key={index}><strong>{inline(item.title)}.</strong> {inline(item.body)}</li>)}
+      </ol>
+      <p><a href="#tool">Return to the white screen tool</a></p>
       {/* The sweep illustrates the path already described by the steps. */}
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img src="/images/sweep.png" alt="" width={900} height={300} loading="lazy"/>
       <p><a href="https://www.eizo.be/monitor-test/">EIZO Monitor Test</a></p>
-    </> : undefined}>
+    </Section>:<Section key={s.id} id={s.id==='tool'?'white-surface':s.id} title={s.title}>
       <p>{inline(s.body??"" )}</p>
       <figure><div className="ss-scroll"><table aria-label={s.title}>
         <tbody>{(s.items??s.steps??[]).map((item,index)=><tr key={index}>

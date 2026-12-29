@@ -36,9 +36,21 @@
     },
     {
       "id": "display-check",
-      "title": "Check a display for marks",
-      "body": "A plain white background makes a small dark spot easier to find than a busy desktop does. Start with a wide view, then take a closer look at one strip at a time.",
+      "title": "White screen test: check a fixed dark spot",
+      "body": "Suppose you notice a small dark spot on white. Use the screen’s edges as landmarks and note its location without touching the panel.",
       "steps": [
+        {
+          "title": "Compare the same spot on two white views",
+          "body": "Use the original white view for this white display test, then open another plain white image on the same physical display. Look at the exact same position on the panel in both views, not the same position in the browser window. If fullscreen is unavailable, compare only where both views show white."
+        },
+        {
+          "title": "If the spot stays, check for surface dust",
+          "body": "If the spot appears in both views at that position, turn off the display and inspect the same spot with light coming from the side. If you see dust or a fingerprint, follow the manufacturer’s cleaning instructions. Don’t press on the panel."
+        },
+        {
+          "title": "If it appears on only one page, check that page first",
+          "body": "Reload that page and check whether the mark is part of its content or comes from a browser extension. A mark you see on only one page isn’t enough to conclude you have a bad pixel."
+        },
         {
           "title": "Choose the screen",
           "body": "If you use two monitors, move this window onto the one you want to inspect before you start. Maximize the window so you can see as much as possible even if the browser keeps its controls visible."
@@ -52,16 +64,8 @@
           "body": "Start at the top left and follow a horizontal strip across to the right edge. Drop your gaze a little and scan back. Overlap the strips slightly so you don’t skip the space between them."
         },
         {
-          "title": "Locate the spot",
-          "body": "Use two edges as landmarks. For example, a speck might be a thumb’s width from the right edge and level with the middle of the screen. Note where it is without touching the panel."
-        },
-        {
-          "title": "Rule out surface dust",
-          "body": "Exit the test and turn off the display. Look at the same spot in light coming from the side. If you can see dust or a fingerprint, follow the manufacturer’s cleaning instructions. Never press on a suspected bad pixel."
-        },
-        {
-          "title": "Check again on white",
-          "body": "Reopen the view and find the same area. A tiny black point that stays in place could be a dead pixel. A single faulty subpixel can look like a colored dot instead. Neither appearance alone confirms a defect."
+          "title": "What a dot can look like",
+          "body": "A tiny black point can be a dead pixel, and a faulty subpixel can look like a colored dot. Neither appearance alone confirms a defect."
         },
         {
           "title": "Change your angle",
